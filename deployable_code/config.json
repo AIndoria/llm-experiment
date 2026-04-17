@@ -1,0 +1,32 @@
+{
+  "log_server_url": "http://<REDACTED_HOST>:5000/log",
+  "max_raw_turns": 10,
+  "turns_to_summarize": 5,
+  "turn_delay_seconds": 240,
+  "agents": [
+    {
+      "name": "claude",
+      "provider": "anthropic",
+      "thinker_model": "claude-sonnet-4-5",
+      "scribe_model": "claude-haiku-4-5",
+      "api_key": "<REDACTED_ANTHROPIC_API_KEY>",
+      "base_url": "https://api.anthropic.com/v1"
+    },
+    {
+      "name": "gemini",
+      "provider": "google",
+      "thinker_model": "gemini-2.5-pro",
+      "scribe_model": "gemini-2.5-flash",
+      "api_key": "<REDACTED_GOOGLE_API_KEY>",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai"
+    },
+    {
+      "name": "openai",
+      "provider": "openai",
+      "thinker_model": "gpt-4o",
+      "scribe_model": "gpt-4-mini",
+      "api_key": "<REDACTED_OPENAI_API_KEY>",
+      "base_url": "https://api.openai.com/v1/"
+    }
+  ]
+}
